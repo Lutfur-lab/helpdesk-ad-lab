@@ -1,4 +1,4 @@
-# Help Desk Active Directory Lab
+# Help Desk Lab: Active Directory and Microsoft Entra ID
 
 A home lab where I practise everyday IT service desk work in Active Directory. Each task is written up the way a support team would: a ticket with the issue, steps taken, the fix and screenshot evidence, plus the checklists and knowledge-base articles I would use at work.
 
@@ -8,9 +8,12 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 - **DC01:** Windows Server 2025, domain controller for `lab.local`
 - **CLIENT01:** Windows 11, domain-joined workstation
 - **Platform:** VirtualBox, internal network `labnet`
+- **Cloud:** a free Microsoft Entra ID tenant, with a service desk agent on the Helpdesk Administrator role
 - Full details: [docs/lab-setup.md](docs/lab-setup.md)
 
 ## Tickets
+
+### Active Directory (on-premises)
 | # | Ticket | Priority | Status |
 |---|---|---|---|
 | 001 | [Password reset](tickets/001-password-reset/) | Low | Complete |
@@ -25,6 +28,17 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 | 010 | [Shared folder access (HR)](tickets/010-shared-folder-access-hr/) | Medium | Complete |
 | 011 | [Join a PC to the domain](tickets/011-join-a-pc-to-the-domain/) | Medium | Complete |
 
+### Microsoft Entra ID (cloud)
+| # | Ticket | Priority | Status |
+|---|---|---|---|
+| 012 | [Create a user in Entra ID](tickets/012-create-a-user-in-entra-id/) | Low | Complete |
+| 013 | [Assign the Helpdesk Administrator role](tickets/013-assign-the-helpdesk-administrator-role/) | Medium | Complete |
+| 014 | [Reset a password in Entra ID](tickets/014-reset-a-password-in-entra-id/) | Low | Complete |
+| 015 | [Least-privilege check for the service desk role](tickets/015-least-privilege-check-for-the-service-desk-role/) | Medium | Complete |
+| 016 | [Add a user to a group in Entra ID](tickets/016-add-a-user-to-a-group-in-entra-id/) | Low | Complete |
+| 017 | [Disable a leaver in Entra ID](tickets/017-disable-a-leaver-in-entra-id/) | Medium | Complete |
+| 018 | [Check sign-in logs](tickets/018-check-sign-in-logs/) | Medium | Draft |
+
 "Draft" tickets are written up and waiting for screenshots.
 
 ## Knowledge base
@@ -35,6 +49,8 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 - [KB-005: Change of department (mover)](docs/knowledge-base/kb-005-mover-checklist.md)
 - [KB-006: Give access to a shared folder](docs/knowledge-base/kb-006-shared-folder-access.md)
 - [KB-007: Check a user's groups](docs/knowledge-base/kb-007-check-group-membership.md)
+- [KB-008: Reset a password in Entra ID](docs/knowledge-base/kb-008-reset-a-password-in-entra-id.md)
+- [KB-009: Which Entra role does the service desk need?](docs/knowledge-base/kb-009-service-desk-roles.md)
 
 ## Process and reference
 - [How I handle a ticket](docs/ticket-process.md)
@@ -47,13 +63,15 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 - Passwords and lockouts: reset, forced change, find and unlock locked accounts
 - OU and group management, and checking group membership
 - Shared folder access: share and NTFS permissions, tested with member and non-member accounts
+- Cloud identity: create users, reset passwords, groups, disable leavers in Microsoft Entra ID
+- Least privilege: a service desk agent on the Helpdesk Administrator role, with limits tested
 - PowerShell checks alongside the GUI
 - Clear ticket notes, troubleshooting and documentation
 
 ## Next steps
 - Group Policy: drive mapping and password policy
 - Break/fix drills
-- Microsoft 365 and Entra ID labs
+- Microsoft 365: licences, shared mailbox, Teams
 
 ## Author
 MD Lutfur Rahaman

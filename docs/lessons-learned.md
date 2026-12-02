@@ -43,7 +43,21 @@ Real problems from the lab, and what each one taught me.
 - **Fix used:** `Search-ADAccount -LockedOut` as the main method.
 - **Lesson:** Know the command line as a reliable second method.
 
-## 7. `%logonserver%` printed as text
+## 7. Entra sign-in error from a trailing dot
+- **Problem:** Entra showed "redirect URI does not match" when signing in as the agent.
+- **Cause:** The address was typed as `entra.microsoft.com.` with a dot on the end.
+- **Fix:** Typed `entra.microsoft.com` without the dot.
+- **Lesson:** Check the exact address before looking for account problems.
+
+<img src="images/lesson-entra-redirect-error.png" width="500" alt="Entra redirect URI error">
+
+## 8. "No role assignments found"
+- **Problem:** The Helpdesk Administrator assignments page said none were found.
+- **Cause:** The search box only filters people who already have the role, and nobody had it yet.
+- **Fix:** Cleared the search and used Add assignments.
+- **Lesson:** An empty list can mean "nothing assigned yet".
+
+## 9. `%logonserver%` printed as text
 - **Problem:** `echo %logonserver%` in PowerShell printed `%logonserver%` instead of the server name.
 - **Cause:** `%variable%` works in Command Prompt. PowerShell uses `$env:` variables.
 - **Fix:** Run `$env:LOGONSERVER` in PowerShell, or use Command Prompt.

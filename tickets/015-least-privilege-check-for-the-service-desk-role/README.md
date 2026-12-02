@@ -1,0 +1,31 @@
+# Ticket 015: Least-privilege check for the service desk role
+
+| Field | Detail |
+|---|---|
+| Date | 2026-12-02 |
+| Category | Microsoft Entra ID |
+| Priority | Medium |
+| Affected user | Emma Brown |
+| Status | Resolved |
+
+## Issue
+Check that a service desk agent cannot do admin-only actions.
+
+## Steps taken
+1. Signed in as the Helpdesk Administrator.
+2. Opened a user: Reset password is available, Delete is greyed out.
+3. Opened the user's Settings tab: Account enabled is greyed out, so the agent cannot disable accounts.
+
+## Resolution
+The agent can reset passwords but cannot delete or disable users. Those tasks go to a higher role.
+
+## Evidence
+<img src="015-entra-delete-greyed-out.png" width="650" alt="Reset password available, Delete greyed out">
+
+*Reset password available, Delete greyed out*
+
+<img src="015-entra-account-enabled-greyed.png" width="650" alt="Account enabled is read-only for the agent">
+
+*Account enabled is read-only for the agent*
+
+[Back to all tickets](../../README.md#tickets)
