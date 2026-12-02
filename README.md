@@ -37,7 +37,7 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 | 015 | [Least-privilege check for the service desk role](tickets/015-least-privilege-check-for-the-service-desk-role/) | Medium | Complete |
 | 016 | [Add a user to a group in Entra ID](tickets/016-add-a-user-to-a-group-in-entra-id/) | Low | Complete |
 | 017 | [Disable a leaver in Entra ID](tickets/017-disable-a-leaver-in-entra-id/) | Medium | Complete |
-| 018 | [Check sign-in logs](tickets/018-check-sign-in-logs/) | Medium | Draft |
+| 018 | [Check sign-in logs](tickets/018-check-sign-in-logs/) | Medium | Complete |
 
 "Draft" tickets are written up and waiting for screenshots.
 
