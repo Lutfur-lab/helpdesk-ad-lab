@@ -13,7 +13,7 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 ## Tickets
 | # | Ticket | Priority | Status |
 |---|---|---|---|
-| 001 | [Password reset](tickets/001-password-reset/) | Low | Draft |
+| 001 | [Password reset](tickets/001-password-reset/) | Low | Complete |
 | 002 | [Account lockout](tickets/002-account-lockout/) | Medium | Complete |
 | 003 | [Force password change at next logon](tickets/003-force-password-change-at-next-logon/) | Low | Complete |
 | 004 | [Leaver: disable account](tickets/004-leaver-disable-account/) | Medium | Complete |
