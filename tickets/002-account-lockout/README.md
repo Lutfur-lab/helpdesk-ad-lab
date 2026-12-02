@@ -22,12 +22,12 @@ User cannot sign in. Account locked after repeated wrong passwords.
 Account unlocked. User can sign in.
 
 ## Evidence
-<img src="../screenshots/002-locked-out-message.png" width="650" alt="Sign-in message on CLIENT01 for a locked account">
+<img src="002-locked-out-message.png" width="650" alt="Sign-in message on CLIENT01 for a locked account">
 
 *Sign-in message on CLIENT01 for a locked account*
 
-<img src="../screenshots/002-unlock-account.png" width="650" alt="Unlock account option on the Account tab">
+<img src="002-unlock-account.png" width="650" alt="Unlock account option on the Account tab">
 
 *Unlock account option on the Account tab*
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

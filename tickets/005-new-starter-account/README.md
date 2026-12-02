@@ -19,8 +19,8 @@ New starter joining Sales needs an account.
 Account created in the correct OU with role details.
 
 ## Evidence
-<img src="../screenshots/005-new-starter-properties.png" width="650" alt="Safwan Ali account properties in the Sales OU">
+<img src="005-new-starter-properties.png" width="650" alt="Safwan Ali account properties in the Sales OU">
 
 *Safwan Ali account properties in the Sales OU*
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

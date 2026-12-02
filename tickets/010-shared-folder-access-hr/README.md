@@ -22,28 +22,28 @@ HR staff need access to the HR shared folder. Other staff must not.
 Only HR-Files members can use the folder. Group changes apply after a new sign-in.
 
 ## Evidence
-<img src="../screenshots/010-hr-ou-and-group.png" width="650" alt="HR OU with the HR-Files group and users">
+<img src="010-hr-ou-and-group.png" width="650" alt="HR OU with the HR-Files group and users">
 
 *HR OU with the HR-Files group and users*
 
-<img src="../screenshots/010-share-permissions.png" width="650" alt="Share permissions: HR-Files with Change">
+<img src="010-share-permissions.png" width="650" alt="Share permissions: HR-Files with Change">
 
 *Share permissions: HR-Files with Change*
 
-<img src="../screenshots/010-ntfs-permission-entry.png" width="650" alt="NTFS entry: HR-Files with Modify">
+<img src="010-ntfs-permission-entry.png" width="650" alt="NTFS entry: HR-Files with Modify">
 
 *NTFS entry: HR-Files with Modify*
 
-<img src="../screenshots/010-ntfs-permissions-list.png" width="650" alt="NTFS permission list after disabling inheritance">
+<img src="010-ntfs-permissions-list.png" width="650" alt="NTFS permission list after disabling inheritance">
 
 *NTFS permission list after disabling inheritance*
 
-<img src="../screenshots/010-test-member-access.png" width="650" alt="HR member can create files in \\DC01\hr">
+<img src="010-test-member-access.png" width="650" alt="HR member can create files in \\DC01\hr">
 
 *HR member can create files in \\DC01\hr*
 
-<img src="../screenshots/010-test-non-member-denied.png" width="650" alt="Non-member is denied access">
+<img src="010-test-non-member-denied.png" width="650" alt="Non-member is denied access">
 
 *Non-member is denied access*
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

@@ -22,20 +22,20 @@ Employee has left the company. Access must be removed but the account kept.
 Account disabled, groups removed, annotated and moved to Disabled Users. It was not deleted, so it can be restored if needed.
 
 ## Evidence
-<img src="../screenshots/004-disable-confirmation.png" width="650" alt="ADUC confirms the account is disabled (shown for john smith)">
+<img src="004-disable-confirmation.png" width="650" alt="ADUC confirms the account is disabled (shown for john smith)">
 
 *ADUC confirms the account is disabled (shown for john smith)*
 
-<img src="../screenshots/004-remove-groups.png" width="650" alt="Removing the user from a group">
+<img src="004-remove-groups.png" width="650" alt="Removing the user from a group">
 
 *Removing the user from a group*
 
-<img src="../screenshots/004-signin-blocked.png" width="650" alt="Sign-in blocked on CLIENT01 for sara khan">
+<img src="004-signin-blocked.png" width="650" alt="Sign-in blocked on CLIENT01 for sara khan">
 
 *Sign-in blocked on CLIENT01 for sara khan*
 
-<img src="../screenshots/004-disabled-users-ou.png" width="650" alt="Account in the Disabled Users OU with a leaver note">
+<img src="004-disabled-users-ou.png" width="650" alt="Account in the Disabled Users OU with a leaver note">
 
 *Account in the Disabled Users OU with a leaver note*
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

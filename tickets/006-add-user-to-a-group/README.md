@@ -22,4 +22,4 @@ User is a member of IT-Support. The user must sign out and in again.
 ## Evidence
 _Screenshots to be added._
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

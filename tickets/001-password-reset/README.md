@@ -23,4 +23,4 @@ Password reset. The user signs in and sets a new password.
 ## Evidence
 _Screenshots to be added._
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

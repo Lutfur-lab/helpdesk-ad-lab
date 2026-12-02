@@ -20,8 +20,8 @@ User cannot access a resource. Needed to check group membership.
 Found the missing group. The fix is in ticket 006. See lessons learned for a typo I hit first.
 
 ## Evidence
-<img src="../screenshots/007-groups-powershell.png" width="650" alt="PowerShell shows john.smith's groups">
+<img src="007-groups-powershell.png" width="650" alt="PowerShell shows john.smith's groups">
 
 *PowerShell shows john.smith's groups*
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

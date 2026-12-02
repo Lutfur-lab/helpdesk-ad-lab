@@ -18,9 +18,9 @@
 | Groups | Sales-Staff, HR-Files, IT-Support |
 | Users | sara.khan, john.smith, amy.jones, tom.lee, safwan.ali, Md Rahaman, Md Rana |
 
-<img src="../screenshots/lab-ou-structure.png" width="600" alt="Active Directory OU structure">
+<img src="images/lab-ou-structure.png" width="600" alt="Active Directory OU structure">
 
-<img src="../screenshots/lab-vms-running.png" width="800" alt="DC01 and CLIENT01 running in VirtualBox">
+<img src="images/lab-vms-running.png" width="800" alt="DC01 and CLIENT01 running in VirtualBox">
 
 *Both VMs running. I use VirtualBox snapshots to roll back between tasks.*
 

@@ -20,8 +20,8 @@ Employee changed department from Sales to IT.
 Account is in the IT OU. Group membership should be updated to match the new department (see KB-005).
 
 ## Evidence
-<img src="../screenshots/008-ou-before-after.png" width="650" alt="DistinguishedName before (Sales) and after (IT)">
+<img src="008-ou-before-after.png" width="650" alt="DistinguishedName before (Sales) and after (IT)">
 
 *DistinguishedName before (Sales) and after (IT)*
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

@@ -22,8 +22,8 @@ A new Windows 11 PC needs to join lab.local.
 CLIENT01 is domain-joined and accepts domain sign-ins.
 
 ## Evidence
-<img src="../screenshots/011-whoami-domain-user.png" width="650" alt="whoami shows a domain account on CLIENT01">
+<img src="011-whoami-domain-user.png" width="650" alt="whoami shows a domain account on CLIENT01">
 
 *whoami shows a domain account on CLIENT01*
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

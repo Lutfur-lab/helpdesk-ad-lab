@@ -21,12 +21,12 @@ Users report they cannot log in. Needed to find locked accounts.
 Locked account found and unlocked. The GUI saved query returned no results while PowerShell showed the account, so PowerShell is the reliable method (see lessons learned).
 
 ## Evidence
-<img src="../screenshots/009-saved-query-settings.png" width="650" alt="Saved query settings in ADUC">
+<img src="009-saved-query-settings.png" width="650" alt="Saved query settings in ADUC">
 
 *Saved query settings in ADUC*
 
-<img src="../screenshots/009-saved-query-empty.png" width="650" alt="Saved query result">
+<img src="009-saved-query-empty.png" width="650" alt="Saved query result">
 
 *Saved query result*
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

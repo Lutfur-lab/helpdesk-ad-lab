@@ -23,20 +23,20 @@ A user must set their own password at next sign-in.
 The user set their own password at first sign-in. See lessons learned for the complexity rules.
 
 ## Evidence
-<img src="../screenshots/003-must-change-prompt.png" width="650" alt="Windows asks the user to change the password">
+<img src="003-must-change-prompt.png" width="650" alt="Windows asks the user to change the password">
 
 *Windows asks the user to change the password*
 
-<img src="../screenshots/003-change-password-form.png" width="650" alt="Change password form">
+<img src="003-change-password-form.png" width="650" alt="Change password form">
 
 *Change password form*
 
-<img src="../screenshots/003-password-rejected.png" width="650" alt="A weak password is rejected by the domain policy">
+<img src="003-password-rejected.png" width="650" alt="A weak password is rejected by the domain policy">
 
 *A weak password is rejected by the domain policy*
 
-<img src="../screenshots/003-password-changed.png" width="650" alt="Password changed successfully">
+<img src="003-password-changed.png" width="650" alt="Password changed successfully">
 
 *Password changed successfully*
 
-[Back to all tickets](../README.md#tickets)
+[Back to all tickets](../../README.md#tickets)

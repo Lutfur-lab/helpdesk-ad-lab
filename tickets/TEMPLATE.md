@@ -19,4 +19,4 @@ What the user reported.
 What fixed it and the result.
 
 ## Evidence
-Add screenshots from the `screenshots` folder.
+Put screenshots in the same folder as this ticket and link them here.

@@ -13,17 +13,17 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 ## Tickets
 | # | Ticket | Priority | Status |
 |---|---|---|---|
-| 001 | [Password reset](tickets/001-password-reset.md) | Low | Draft |
-| 002 | [Account lockout](tickets/002-account-lockout.md) | Medium | Complete |
-| 003 | [Force password change at next logon](tickets/003-force-password-change-at-next-logon.md) | Low | Complete |
-| 004 | [Leaver: disable account](tickets/004-leaver-disable-account.md) | Medium | Complete |
-| 005 | [New starter account](tickets/005-new-starter-account.md) | Medium | Complete |
-| 006 | [Add user to a group](tickets/006-add-user-to-a-group.md) | Low | Draft |
-| 007 | [Check a user's groups](tickets/007-check-user-groups.md) | Low | Complete |
-| 008 | [Move user to another OU](tickets/008-move-user-to-another-ou.md) | Low | Complete |
-| 009 | [Find locked-out users](tickets/009-find-locked-out-users.md) | Medium | Complete |
-| 010 | [Shared folder access (HR)](tickets/010-shared-folder-access-hr.md) | Medium | Complete |
-| 011 | [Join a PC to the domain](tickets/011-join-a-pc-to-the-domain.md) | Medium | Complete |
+| 001 | [Password reset](tickets/001-password-reset/) | Low | Draft |
+| 002 | [Account lockout](tickets/002-account-lockout/) | Medium | Complete |
+| 003 | [Force password change at next logon](tickets/003-force-password-change-at-next-logon/) | Low | Complete |
+| 004 | [Leaver: disable account](tickets/004-leaver-disable-account/) | Medium | Complete |
+| 005 | [New starter account](tickets/005-new-starter-account/) | Medium | Complete |
+| 006 | [Add user to a group](tickets/006-add-user-to-a-group/) | Low | Draft |
+| 007 | [Check a user's groups](tickets/007-check-user-groups/) | Low | Complete |
+| 008 | [Move user to another OU](tickets/008-move-user-to-another-ou/) | Low | Complete |
+| 009 | [Find locked-out users](tickets/009-find-locked-out-users/) | Medium | Complete |
+| 010 | [Shared folder access (HR)](tickets/010-shared-folder-access-hr/) | Medium | Complete |
+| 011 | [Join a PC to the domain](tickets/011-join-a-pc-to-the-domain/) | Medium | Complete |
 
 "Draft" tickets are written up and waiting for screenshots.
 

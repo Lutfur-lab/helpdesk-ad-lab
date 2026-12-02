@@ -14,7 +14,7 @@ Real problems from the lab, and what each one taught me.
 - **Fix:** Retyped it correctly. Tab completion avoids the mistake.
 - **Lesson:** Read the first line of an error before looking for complicated causes.
 
-<img src="../screenshots/lesson-powershell-typo.png" width="700" alt="PowerShell cmdlet typo error">
+<img src="images/lesson-powershell-typo.png" width="700" alt="PowerShell cmdlet typo error">
 
 ## 3. New password rejected at first sign-in
 - **Problem:** After a forced password change, Windows refused the new password.
@@ -22,7 +22,7 @@ Real problems from the lab, and what each one taught me.
 - **Fix:** Chose a longer password with upper and lower case, a number and a symbol.
 - **Lesson:** Tell users the password rules before they hit the error.
 
-<img src="../screenshots/003-password-rejected.png" width="600" alt="Password does not meet complexity requirements">
+<img src="images/003-password-rejected.png" width="600" alt="Password does not meet complexity requirements">
 
 ## 4. Group changes did not apply straight away
 - **Problem:** A newly added group member could not use the resource.
@@ -36,7 +36,7 @@ Real problems from the lab, and what each one taught me.
 - **Fix:** Changed the share permission to Change (not Full Control). NTFS stays at Modify.
 - **Lesson:** Check both share and NTFS permissions.
 
-<img src="../screenshots/010-share-permissions-before.png" width="520" alt="Share permission set to Read">
+<img src="images/010-share-permissions-before.png" width="520" alt="Share permission set to Read">
 
 ## 6. Saved query in ADUC returned nothing
 - **Problem:** The "Locked users" saved query was empty while PowerShell reported a locked account.
@@ -49,4 +49,4 @@ Real problems from the lab, and what each one taught me.
 - **Fix:** Run `$env:LOGONSERVER` in PowerShell, or use Command Prompt.
 - **Lesson:** Know which shell you are in.
 
-<img src="../screenshots/011-whoami-domain-user.png" width="650" alt="whoami and echo logonserver in PowerShell">
+<img src="images/011-whoami-domain-user.png" width="650" alt="whoami and echo logonserver in PowerShell">
