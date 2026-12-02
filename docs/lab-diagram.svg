@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-label="Lab network: DC01 and CLIENT01 on the internal network labnet">
+  <rect width="720" height="300" fill="#f6f8fa"/>
+  <rect x="20" y="20" width="680" height="260" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="50" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#1f2328">VirtualBox host: Internal Network "labnet" (192.168.10.0/24)</text>
+  <rect x="60" y="90" width="230" height="140" rx="10" fill="#e8f0fb" stroke="#1d4e89" stroke-width="2"/>
+  <text x="175" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1d4e89">DC01</text>
+  <text x="175" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1f2328">Windows Server 2025</text>
+  <text x="175" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1f2328">AD DS, DNS, Group Policy</text>
+  <text x="175" y="196" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1f2328">192.168.10.10</text>
+  <text x="175" y="216" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1f2328">Domain: lab.local</text>
+  <rect x="430" y="90" width="230" height="140" rx="10" fill="#e9f7ef" stroke="#1f7a4d" stroke-width="2"/>
+  <text x="545" y="125" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#1f7a4d">CLIENT01</text>
+  <text x="545" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1f2328">Windows 11 Enterprise</text>
+  <text x="545" y="170" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1f2328">Domain-joined workstation</text>
+  <text x="545" y="196" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#1f2328">192.168.10.20</text>
+  <line x1="290" y1="160" x2="430" y2="160" stroke="#57606a" stroke-width="3"/>
+  <text x="360" y="150" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#57606a">labnet</text>
+</svg>
