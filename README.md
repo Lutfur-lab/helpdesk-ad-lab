@@ -1,4 +1,4 @@
-# Help Desk Lab: Active Directory and Microsoft Entra ID
+# Help Desk Lab: Active Directory, Microsoft Entra ID and ServiceNow
 
 A home lab where I practise everyday IT service desk work in Active Directory. Each task is written up the way a support team would: a ticket with the issue, steps taken, the fix and screenshot evidence, plus the checklists and knowledge-base articles I would use at work.
 
@@ -39,6 +39,11 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 | 017 | [Disable a leaver in Entra ID](tickets/017-disable-a-leaver-in-entra-id/) | Medium | Complete |
 | 018 | [Check sign-in logs](tickets/018-check-sign-in-logs/) | Medium | Complete |
 
+### ServiceNow (ITSM tool)
+| # | Ticket | Priority | Status |
+|---|---|---|---|
+| 019 | [Create, work and resolve an incident in ServiceNow](tickets/019-create-work-and-resolve-an-incident-in-servicenow/) | Low | Complete |
+
 "Draft" tickets are written up and waiting for screenshots.
 
 ## Knowledge base
@@ -51,6 +56,7 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 - [KB-007: Check a user's groups](docs/knowledge-base/kb-007-check-group-membership.md)
 - [KB-008: Reset a password in Entra ID](docs/knowledge-base/kb-008-reset-a-password-in-entra-id.md)
 - [KB-009: Which Entra role does the service desk need?](docs/knowledge-base/kb-009-service-desk-roles.md)
+- [KB-010: Work notes vs additional comments (ServiceNow)](docs/knowledge-base/kb-010-work-notes-vs-comments.md)
 
 ## Process and reference
 - [How I handle a ticket](docs/ticket-process.md)
@@ -63,6 +69,7 @@ A home lab where I practise everyday IT service desk work in Active Directory. E
 - Passwords and lockouts: reset, forced change, find and unlock locked accounts
 - OU and group management, and checking group membership
 - Shared folder access: share and NTFS permissions, tested with member and non-member accounts
+- ServiceNow: create, work and resolve an incident (priority, work notes vs comments, resolution code)
 - Cloud identity: create users, reset passwords, groups, disable leavers in Microsoft Entra ID
 - Least privilege: a service desk agent on the Helpdesk Administrator role, with limits tested
 - PowerShell checks alongside the GUI

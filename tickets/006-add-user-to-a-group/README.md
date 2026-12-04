@@ -6,7 +6,7 @@
 | Category | Active Directory |
 | Priority | Low |
 | Affected user | john.smith |
-| Status | Resolved |
+| Status | Draft |
 
 ## Issue
 User needs access to the IT-Support group.
